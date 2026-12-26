@@ -1,0 +1,58 @@
+{
+  "name": "sanad-web",
+  "version": "1.0.0",
+  "description": "Sanad web: the desk where a team looks after its chatbot, and the chat widget that any website can embed with one script tag",
+  "private": true,
+  "license": "MIT",
+  "packageManager": "pnpm@11.3.0",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "node widget/build.mjs && next dev -p 3021",
+    "build": "node widget/build.mjs && next build",
+    "start": "next start -p 3021",
+    "widget": "node widget/build.mjs",
+    "widget:watch": "node widget/build.mjs --watch",
+    "demo:site": "node scripts/demo-site.mjs",
+    "lint": "eslint .",
+    "typecheck": "next typegen && tsc --noEmit && tsc --noEmit -p widget",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "drive": "node scripts/drive.mjs",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/anek-devanagari": "^5.2.0",
+    "@fontsource-variable/anek-latin": "^5.2.0",
+    "@fontsource-variable/anek-tamil": "^5.2.0",
+    "@fontsource/ibm-plex-sans-arabic": "^5.3.1",
+    "@tabler/icons-react": "^3.30.0",
+    "@tanstack/react-query": "^5.108.8",
+    "clsx": "^2.1.1",
+    "next": "^16.5.3",
+    "radix-ui": "^1.8.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sonner": "^2.0.8",
+    "tailwind-merge": "^3.7.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.25.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "eslint-config-prettier": "^10.2.0",
+    "preact": "^10.26.0",
+    "prettier": "^3.10.3",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "puppeteer-core": "^26.2.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

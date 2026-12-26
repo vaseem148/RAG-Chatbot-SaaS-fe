@@ -1,0 +1,97 @@
+@import 'tailwindcss';
+@import '../../shared/evidence.css' layer(components);
+
+@theme {
+  --font-sans:
+    'Anek Latin Variable', 'Anek Tamil Variable', 'Anek Devanagari Variable',
+    'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Code', 'SF Mono', Consolas, monospace;
+
+  --color-ink: #1b2632;
+  --color-soft: #536171;
+  --color-faint: #6f7d8c;
+  --color-line: #e0e5ec;
+  --color-edge: #c3ccd7;
+  --color-page: #f3f5f8;
+  --color-wash: #f8f9fb;
+
+  --color-rail: #17253b;
+  --color-rail-on: #2a3c58;
+
+  --color-blue: #1b5fd0;
+  --color-blue-deep: #134aa8;
+  --color-blue-tint: #e9f0fc;
+  --color-green: #177a50;
+  --color-green-tint: #e3f4ea;
+  --color-red: #c5361d;
+  --color-red-tint: #fcebe7;
+  --color-amber: #9a5b00;
+  --color-amber-tint: #fcf0d8;
+
+  /* The felt pen. It marks evidence and nothing else. */
+  --color-marker: #ffe37a;
+
+  --text-xs: 0.8125rem;
+  --text-xs--line-height: 1.4;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.45;
+  --text-base: 0.9375rem;
+  --text-base--line-height: 1.5;
+  --text-lg: 1.0625rem;
+  --text-lg--line-height: 1.4;
+  --text-xl: 1.3125rem;
+  --text-xl--line-height: 1.3;
+  --text-2xl: 1.625rem;
+  --text-2xl--line-height: 1.2;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  --shadow-float: 0 0 0 1px rgb(23 37 59 / 0.09), 0 8px 24px rgb(23 37 59 / 0.14);
+}
+
+@layer base {
+  :root {
+    --sn-ink: var(--color-ink);
+    --sn-soft: var(--color-soft);
+    --sn-line: var(--color-line);
+    --sn-accent: var(--color-blue);
+    --sn-round: 9px;
+  }
+  html {
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-page text-base text-ink;
+    font-feature-settings: 'tnum' 0;
+  }
+  button {
+    cursor: pointer;
+  }
+  :disabled {
+    cursor: not-allowed;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-blue);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: #cfe0fb;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+}
+
+@utility num {
+  font-variant-numeric: tabular-nums;
+}
+@utility thin-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #c3ccd7 transparent;
+}

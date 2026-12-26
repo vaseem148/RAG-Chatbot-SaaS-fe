@@ -1,0 +1,761 @@
+[
+  {
+    "question": "What is the late fee?",
+    "language": "en",
+    "outcome": "disagree",
+    "parts": [
+      {
+        "k": "say",
+        "t": "My sources do not agree on this, so please check before you rely on it:"
+      },
+      {
+        "b": [53, 57],
+        "c": [0],
+        "k": "quote",
+        "t": "If a bill is not paid by its due date, a late fee of ₹100 is added to the next bill.",
+        "side": "a"
+      },
+      {
+        "b": [45, 48],
+        "c": [1],
+        "k": "quote",
+        "t": "If you pay after the due date, a late fee of ₹50 is added to your next bill.",
+        "side": "b"
+      }
+    ],
+    "citations": [
+      {
+        "s": [27],
+        "w": [27, 53, 57],
+        "src": 3,
+        "kind": "pdf",
+        "open": true,
+        "page": 1,
+        "quote": "If a bill is not paid by its due date, a late fee of ₹100 is added to the next bill.",
+        "title": "Terms of service",
+        "heading": "6. When a bill is not paid"
+      },
+      {
+        "s": [71],
+        "w": [71, 45, 48],
+        "src": 9,
+        "url": "/kuruvi/help/pay-your-bill.html",
+        "kind": "site",
+        "open": true,
+        "page": 4,
+        "quote": "If you pay after the due date, a late fee of ₹50 is added to your next bill.",
+        "title": "Pay your bill",
+        "heading": "If you pay late"
+      }
+    ],
+    "pages": [
+      {
+        "no": 1,
+        "title": "Terms of service",
+        "url": null,
+        "blocks": [],
+        "picture": true,
+        "ratio": 1.4150867927036845,
+        "marks": [
+          {
+            "n": 27,
+            "lines": [
+              [5217, 3345, 8784, 3490],
+              [5217, 3505, 6686, 3651]
+            ],
+            "words": [[8340, 3345, 8645, 3490]]
+          }
+        ],
+        "kind": "pdf",
+        "pages": 2,
+        "sentences": [27],
+        "exact": [27, 53, 57],
+        "src": "/home/terms-of-service-1.webp"
+      },
+      {
+        "no": 4,
+        "title": "Pay your bill",
+        "url": "/kuruvi/help/pay-your-bill.html",
+        "blocks": [
+          {
+            "k": "h",
+            "l": 1,
+            "s": [[58, "Pay your bill"]]
+          },
+          {
+            "k": "p",
+            "s": [[59, "Your bill comes on the same day every month, in the app and by email."]]
+          },
+          {
+            "k": "h",
+            "l": 2,
+            "s": [[60, "Ways to pay"]]
+          },
+          {
+            "g": 1,
+            "k": "li",
+            "l": 1,
+            "s": [[61, "UPI: scan the code on the bill or pay to kuruvi@upi.example."]]
+          },
+          {
+            "g": 1,
+            "k": "li",
+            "l": 1,
+            "s": [[62, "Card or net banking: in the app or on our website."]]
+          },
+          {
+            "g": 1,
+            "k": "li",
+            "l": 1,
+            "s": [
+              [63, "Cash: in every Kuruvi shop."],
+              [64, "You get a receipt at once."]
+            ]
+          },
+          {
+            "k": "p",
+            "s": [[65, "We do not take cheques."]]
+          },
+          {
+            "k": "h",
+            "l": 2,
+            "s": [[66, "AutoPay"]]
+          },
+          {
+            "k": "p",
+            "s": [
+              [
+                67,
+                "With UPI AutoPay the bill is paid by itself on the due date, and you save ₹20 every month."
+              ],
+              [68, "You can switch it off at any time in the app under Bills."]
+            ]
+          },
+          {
+            "k": "h",
+            "l": 2,
+            "s": [[69, "If you pay late"]]
+          },
+          {
+            "k": "p",
+            "s": [
+              [70, "A bill has to be paid within 10 days."],
+              [71, "If you pay after the due date, a late fee of ₹50 is added to your next bill."],
+              [
+                72,
+                "We send you a message three days before the due date, so that you do not forget it."
+              ]
+            ]
+          },
+          {
+            "k": "p",
+            "s": [
+              [
+                73,
+                "If your line was suspended, it works again within 30 minutes after you have paid."
+              ]
+            ]
+          },
+          {
+            "k": "h",
+            "l": 2,
+            "s": [[74, "I see an amount that I do not know"]]
+          },
+          {
+            "k": "p",
+            "s": [
+              [75, "Open the bill in the app and tap on the line that you do not understand."],
+              [76, "If the explanation does not help, tap on Ask about this amount."],
+              [77, "Our billing team answers within two working days."],
+              [78, "You do not have to pay the disputed amount until then."]
+            ]
+          },
+          {
+            "k": "h",
+            "l": 2,
+            "s": [[79, "A bill for the tax office"]]
+          },
+          {
+            "k": "p",
+            "s": [
+              [80, "Every bill can be downloaded as a PDF in the app."],
+              [81, "Bills of the last three years are kept there."]
+            ]
+          }
+        ],
+        "picture": false,
+        "ratio": null,
+        "marks": [],
+        "kind": "site",
+        "pages": 11,
+        "sentences": [71],
+        "exact": [71, 45, 48]
+      }
+    ]
+  },
+  {
+    "question": "How high is the deposit for the router?",
+    "language": "en",
+    "outcome": "answered",
+    "parts": [
+      {
+        "k": "lead",
+        "t": "This is written in Plans and prices:"
+      },
+      {
+        "c": [0],
+        "k": "table",
+        "hits": [0],
+        "rows": [
+          [
+            ["What", "Router deposit"],
+            ["Price", "₹1,500"],
+            ["Good to know", "Paid back when you return the router"]
+          ]
+        ],
+        "exact": [0, 1]
+      }
+    ],
+    "citations": [
+      {
+        "s": [25],
+        "w": [25, 29, 35],
+        "src": 1,
+        "kind": "pdf",
+        "open": true,
+        "page": 2,
+        "quote": "What: Router deposit; Price: ₹1,500; Good to know: Paid back when you return the router",
+        "title": "Plans and prices",
+        "heading": "Once, at the start"
+      }
+    ],
+    "pages": [
+      {
+        "no": 2,
+        "title": "Plans and prices",
+        "url": null,
+        "blocks": [],
+        "picture": true,
+        "ratio": 1.4150867927036845,
+        "marks": [
+          {
+            "n": 25,
+            "lines": [
+              [1019, 1661, 2102, 1819],
+              [3117, 1665, 3559, 1818],
+              [4199, 1665, 6834, 1818]
+            ],
+            "words": [[3117, 1665, 3559, 1818]]
+          }
+        ],
+        "kind": "pdf",
+        "pages": 2,
+        "sentences": [25],
+        "exact": [25, 29, 35],
+        "src": "/home/plans-and-prices-2.webp"
+      }
+    ]
+  },
+  {
+    "question": "வீட்டை மாற்றினால் எவ்வளவு செலவாகும்?",
+    "language": "ta",
+    "outcome": "answered",
+    "parts": [
+      {
+        "k": "lead",
+        "t": "Moving house with Kuruvi Fibre என்பதில் இப்படி எழுதப்பட்டுள்ளது:"
+      },
+      {
+        "c": [0],
+        "k": "quote",
+        "t": "Moving your line costs ₹500. With Nest 500 and Nest Giga it is free once a year."
+      }
+    ],
+    "citations": [
+      {
+        "s": [11, 12],
+        "src": 6,
+        "kind": "md",
+        "open": true,
+        "page": 1,
+        "quote": "Moving your line costs ₹500. With Nest 500 and Nest Giga it is free once a year.",
+        "title": "Moving house with Kuruvi Fibre",
+        "heading": "What it costs"
+      }
+    ],
+    "pages": [
+      {
+        "no": 1,
+        "title": "Moving house with Kuruvi Fibre",
+        "url": null,
+        "blocks": [
+          {
+            "k": "h",
+            "l": 1,
+            "s": [[1, "Moving house with Kuruvi Fibre"]]
+          },
+          {
+            "k": "p",
+            "s": [
+              [2, "Your contract moves with you."],
+              [3, "You keep your plan, your price and your phone number."]
+            ]
+          },
+          {
+            "k": "h",
+            "l": 2,
+            "s": [[4, "Before you move"]]
+          },
+          {
+            "g": 1,
+            "k": "li",
+            "l": 1,
+            "o": "1.",
+            "s": [[5, "Check in the app whether we serve the PIN code of your new home."]]
+          },
+          {
+            "g": 1,
+            "k": "li",
+            "l": 1,
+            "o": "2.",
+            "s": [
+              [6, "Tell us at least 5 days before the move."],
+              [7, "Open the app and choose Account, then I am moving."]
+            ]
+          },
+          {
+            "g": 1,
+            "k": "li",
+            "l": 1,
+            "o": "3.",
+            "s": [
+              [8, "Take the router and its power adapter with you."],
+              [9, "The yellow fibre cable stays in the old home."]
+            ]
+          },
+          {
+            "k": "h",
+            "l": 2,
+            "s": [[10, "What it costs"]]
+          },
+          {
+            "k": "p",
+            "s": [
+              [11, "Moving your line costs ₹500."],
+              [12, "With Nest 500 and Nest Giga it is free once a year."]
+            ]
+          },
+          {
+            "k": "h",
+            "l": 2,
+            "s": [[13, "On the day"]]
+          },
+          {
+            "k": "p",
+            "s": [
+              [14, "A technician connects your line in the new home."],
+              [15, "It takes about one hour."],
+              [16, "You choose the time in the app."]
+            ]
+          },
+          {
+            "k": "h",
+            "l": 2,
+            "s": [[17, "If we do not serve your new address"]]
+          },
+          {
+            "k": "p",
+            "s": [
+              [18, "You can end the contract without notice."],
+              [19, "We pay back the unused months and the router deposit."]
+            ]
+          },
+          {
+            "k": "h",
+            "l": 2,
+            "s": [[20, "Pausing the line"]]
+          },
+          {
+            "k": "p",
+            "s": [
+              [
+                21,
+                "If you are away for a while, you can pause the line for up to 3 months in a year."
+              ],
+              [22, "A paused line costs ₹99 a month instead of the price of your plan."],
+              [23, "You switch the pause on and off in the app."]
+            ]
+          }
+        ],
+        "picture": false,
+        "ratio": null,
+        "marks": [],
+        "kind": "md",
+        "pages": 1,
+        "sentences": [11, 12],
+        "exact": null
+      }
+    ]
+  },
+  {
+    "question": "Nest 100 maasam evlo?",
+    "language": "tl",
+    "outcome": "answered",
+    "parts": [
+      {
+        "k": "lead",
+        "t": "Kuruvi Fibre-la ippadi ezhudhi iruku:"
+      },
+      {
+        "c": [0],
+        "k": "list",
+        "hits": [1],
+        "intro": "",
+        "items": [
+          {
+            "o": "",
+            "t": "100 Mbps"
+          },
+          {
+            "o": "",
+            "t": "₹699 a month"
+          },
+          {
+            "o": "",
+            "t": "3,300 GB at full speed"
+          }
+        ]
+      },
+      {
+        "k": "lead",
+        "t": "“Is there a discount for students?” nu kettadhukku Kuruvi Fibre kudutha badhil:"
+      },
+      {
+        "c": [1],
+        "k": "quote",
+        "t": "Yes. Students pay ₹100 less a month for Nest 100, for 12 months. Show a valid student card in a Kuruvi shop or upload it in the app."
+      }
+    ],
+    "citations": [
+      {
+        "s": [10, 11, 12],
+        "src": 9,
+        "url": "/kuruvi/",
+        "kind": "site",
+        "open": true,
+        "page": 1,
+        "quote": "100 Mbps ₹699 a month 3,300 GB at full speed",
+        "title": "Kuruvi Fibre",
+        "heading": "The wire that brings good news › Five plans. The bird grows with the speed. › Nest 100"
+      },
+      {
+        "s": [16, 17, 18],
+        "src": 8,
+        "kind": "qa",
+        "open": true,
+        "page": 7,
+        "quote": "Yes. Students pay ₹100 less a month for Nest 100, for 12 months. Show a valid student card in a Kuruvi shop or upload it in the app.",
+        "title": "Is there a discount for students?",
+        "heading": ""
+      }
+    ],
+    "pages": [
+      {
+        "no": 1,
+        "title": "Kuruvi Fibre",
+        "url": "/kuruvi/",
+        "blocks": [
+          {
+            "k": "h",
+            "l": 1,
+            "s": [[1, "The wire that brings good news"]]
+          },
+          {
+            "k": "p",
+            "s": [
+              [2, "Fibre right into your home, from ₹499 a month."],
+              [3, "No contract period, and a person who picks up the phone."]
+            ]
+          },
+          {
+            "k": "h",
+            "l": 2,
+            "s": [[4, "Five plans. The bird grows with the speed."]]
+          },
+          {
+            "k": "h",
+            "l": 3,
+            "s": [[5, "Nest 50"]]
+          },
+          {
+            "g": 1,
+            "k": "li",
+            "l": 1,
+            "s": [[6, "50 Mbps"]]
+          },
+          {
+            "g": 1,
+            "k": "li",
+            "l": 1,
+            "s": [[7, "₹499 a month"]]
+          },
+          {
+            "g": 1,
+            "k": "li",
+            "l": 1,
+            "s": [[8, "1,500 GB at full speed"]]
+          },
+          {
+            "k": "h",
+            "l": 3,
+            "s": [[9, "Nest 100"]]
+          },
+          {
+            "g": 1,
+            "k": "li",
+            "l": 1,
+            "s": [[10, "100 Mbps"]]
+          },
+          {
+            "g": 1,
+            "k": "li",
+            "l": 1,
+            "s": [[11, "₹699 a month"]]
+          },
+          {
+            "g": 1,
+            "k": "li",
+            "l": 1,
+            "s": [[12, "3,300 GB at full speed"]]
+          },
+          {
+            "k": "h",
+            "l": 3,
+            "s": [[13, "Nest 200"]]
+          },
+          {
+            "g": 1,
+            "k": "li",
+            "l": 1,
+            "s": [[14, "200 Mbps"]]
+          },
+          {
+            "g": 1,
+            "k": "li",
+            "l": 1,
+            "s": [[15, "₹999 a month"]]
+          },
+          {
+            "g": 1,
+            "k": "li",
+            "l": 1,
+            "s": [[16, "3,300 GB, with TV Lite"]]
+          },
+          {
+            "k": "h",
+            "l": 3,
+            "s": [[17, "Nest 500"]]
+          },
+          {
+            "g": 1,
+            "k": "li",
+            "l": 1,
+            "s": [[18, "500 Mbps"]]
+          },
+          {
+            "g": 1,
+            "k": "li",
+            "l": 1,
+            "s": [[19, "₹1,499 a month"]]
+          },
+          {
+            "g": 1,
+            "k": "li",
+            "l": 1,
+            "s": [[20, "5,000 GB, TV Lite and a mesh point"]]
+          },
+          {
+            "k": "h",
+            "l": 3,
+            "s": [[21, "Nest Giga"]]
+          },
+          {
+            "g": 1,
+            "k": "li",
+            "l": 1,
+            "s": [[22, "1 Gbps"]]
+          },
+          {
+            "g": 1,
+            "k": "li",
+            "l": 1,
+            "s": [[23, "₹2,999 a month"]]
+          },
+          {
+            "g": 1,
+            "k": "li",
+            "l": 1,
+            "s": [[24, "8,000 GB, TV Full and two mesh points"]]
+          },
+          {
+            "k": "p",
+            "s": [
+              [25, "Prices without GST."],
+              [26, "Everything about the plans is in Plans and prices (PDF)."]
+            ]
+          }
+        ],
+        "picture": false,
+        "ratio": null,
+        "marks": [],
+        "kind": "site",
+        "pages": 11,
+        "sentences": [10, 11, 12],
+        "exact": null
+      },
+      {
+        "no": 7,
+        "title": "Is there a discount for students?",
+        "url": null,
+        "blocks": [
+          {
+            "k": "p",
+            "s": [
+              [16, "Yes."],
+              [17, "Students pay ₹100 less a month for Nest 100, for 12 months."],
+              [18, "Show a valid student card in a Kuruvi shop or upload it in the app."]
+            ]
+          }
+        ],
+        "picture": false,
+        "ratio": null,
+        "marks": [],
+        "kind": "qa",
+        "pages": 7,
+        "sentences": [16, 17, 18],
+        "exact": null
+      }
+    ]
+  },
+  {
+    "question": "كيف أغير كلمة مرور الواي فاي؟",
+    "language": "ar",
+    "outcome": "answered",
+    "parts": [
+      {
+        "k": "lead",
+        "t": "هذا ما كُتب في Router guide KF-220:"
+      },
+      {
+        "c": [0],
+        "k": "quote",
+        "t": "Open the Kuruvi app, choose My Wi-Fi and then Change password. The new password needs at least 10 characters. All your devices have to sign in again afterwards."
+      }
+    ],
+    "citations": [
+      {
+        "s": [43, 44, 45],
+        "src": 2,
+        "kind": "pdf",
+        "open": true,
+        "page": 3,
+        "quote": "Open the Kuruvi app, choose My Wi-Fi and then Change password. The new password needs at least 10 characters. All your devices have to sign in again afterwards.",
+        "title": "Router guide KF-220",
+        "heading": "Wi-Fi name and password › Changing the password in the app"
+      }
+    ],
+    "pages": [
+      {
+        "no": 3,
+        "title": "Router guide KF-220",
+        "url": null,
+        "blocks": [],
+        "picture": true,
+        "ratio": 1.4150867927036845,
+        "marks": [
+          {
+            "n": 43,
+            "lines": [
+              [905, 1634, 4656, 1780],
+              [905, 1804, 1577, 1949]
+            ],
+            "words": []
+          },
+          {
+            "n": 44,
+            "lines": [[1615, 1804, 4763, 1949]],
+            "words": []
+          },
+          {
+            "n": 45,
+            "lines": [[905, 1964, 4159, 2110]],
+            "words": []
+          }
+        ],
+        "kind": "pdf",
+        "pages": 4,
+        "sentences": [43, 44, 45],
+        "exact": null,
+        "src": "/home/router-guide-kf-220-3.webp"
+      }
+    ]
+  },
+  {
+    "question": "Do you have a plan for offices?",
+    "language": "en",
+    "outcome": "unknown",
+    "parts": [
+      {
+        "k": "say",
+        "t": "I don't know. I looked through all 9 sources and found nothing that answers this."
+      },
+      {
+        "c": [0],
+        "k": "closest",
+        "t": "The closest I found is about something else:"
+      }
+    ],
+    "citations": [
+      {
+        "s": [6, 7],
+        "src": 1,
+        "kind": "pdf",
+        "open": true,
+        "page": 1,
+        "quote": "Every plan is fibre right into your home. There is no limit on the number of devices, and you can change or end a plan every month.",
+        "title": "Plans and prices",
+        "heading": "Home plans"
+      }
+    ],
+    "pages": [
+      {
+        "no": 1,
+        "title": "Plans and prices",
+        "url": null,
+        "blocks": [],
+        "picture": true,
+        "ratio": 1.4150867927036845,
+        "marks": [
+          {
+            "n": 6,
+            "lines": [[905, 3199, 3834, 3362]],
+            "words": []
+          },
+          {
+            "n": 7,
+            "lines": [
+              [3876, 3199, 8785, 3362],
+              [905, 3386, 2703, 3549]
+            ],
+            "words": []
+          }
+        ],
+        "kind": "pdf",
+        "pages": 2,
+        "sentences": [6, 7],
+        "exact": null,
+        "src": "/home/plans-and-prices-1.webp"
+      }
+    ]
+  }
+]

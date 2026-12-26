@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Preview</title>
+    <style>
+      body {
+        margin: 0;
+        font:
+          16px/1.5 system-ui,
+          sans-serif;
+        background: #fff;
+      }
+      header {
+        height: 52px;
+        border-bottom: 1px solid #e0e5ec;
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        padding: 0 28px;
+      }
+      i {
+        display: block;
+        background: #e8ecf1;
+        border-radius: 3px;
+        height: 11px;
+      }
+      main {
+        padding: 44px 28px;
+        display: grid;
+        gap: 14px;
+        max-width: 520px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <i style="width: 90px; background: #cfd7e0"></i><i style="width: 50px; margin-left: auto"></i
+      ><i style="width: 50px"></i>
+    </header>
+    <main>
+      <i style="width: 78%; height: 30px; background: #cfd7e0"></i
+      ><i style="width: 50%; height: 30px; background: #cfd7e0; margin-bottom: 14px"></i><i></i
+      ><i style="width: 92%"></i><i style="width: 64%"></i>
+    </main>
+    <script>
+      // The widget page of the desk sends changes here before they are saved.
+      window.sanadSettings = { bot: new URL(location.href).searchParams.get('bot') };
+      addEventListener('message', function (event) {
+        if (event.origin !== location.origin || !event.data || !event.data.sanad) return;
+        if (window.Sanad) window.Sanad.set(event.data.sanad);
+      });
+      addEventListener('load', function () {
+        parent.postMessage({ sanadPreview: 'ready' }, location.origin);
+        if (window.Sanad) window.Sanad.open();
+      });
+    </script>
+    <script src="/widget.js"></script>
+  </body>
+</html>

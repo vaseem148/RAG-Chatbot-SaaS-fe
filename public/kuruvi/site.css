@@ -1,0 +1,85 @@
+@font-face { font-family: 'Hind Madurai'; font-weight: 400; font-display: swap; src: url('fonts/hind-madurai-latin-400.woff2') format('woff2'); unicode-range: U+0-20B8, U+20BA-FFFF; }
+@font-face { font-family: 'Hind Madurai'; font-weight: 400; font-display: swap; src: url('fonts/hind-madurai-latin-ext-400.woff2') format('woff2'); unicode-range: U+20B9; }
+@font-face { font-family: 'Hind Madurai'; font-weight: 600; font-display: swap; src: url('fonts/hind-madurai-latin-600.woff2') format('woff2'); unicode-range: U+0-20B8, U+20BA-FFFF; }
+@font-face { font-family: 'Hind Madurai'; font-weight: 600; font-display: swap; src: url('fonts/hind-madurai-latin-ext-600.woff2') format('woff2'); unicode-range: U+20B9; }
+@font-face { font-family: 'Catamaran'; font-weight: 800; font-display: swap; src: url('fonts/catamaran-latin-800.woff2') format('woff2'); unicode-range: U+0-20B8, U+20BA-FFFF; }
+@font-face { font-family: 'Catamaran'; font-weight: 800; font-display: swap; src: url('fonts/catamaran-latin-ext-800.woff2') format('woff2'); unicode-range: U+20B9; }
+@font-face { font-family: 'Catamaran'; font-weight: 900; font-display: swap; src: url('fonts/catamaran-latin-900.woff2') format('woff2'); }
+
+:root { --bark: #4a2314; --clay: #a94722; --sky: #bfe3ec; --mist: #eef7f9; --line: #cddde1; --soft: #5f534b; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: #2b211b; background: #fff; font: 400 1.0625rem/1.6 'Hind Madurai', sans-serif; }
+a { color: var(--clay); text-underline-offset: .18em; }
+:focus-visible { outline: 3px solid var(--bark); outline-offset: 3px; border-radius: 4px; }
+h1, h2, h3 { font-family: 'Catamaran', sans-serif; color: var(--bark); text-wrap: balance; }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .9rem clamp(1rem, 5vw, 4.5rem); }
+.home .top { background: var(--sky); }
+.help .top { border-bottom: 1px solid var(--line); }
+.brand { display: flex; align-items: center; gap: .6rem; font: 800 1.35rem/1 'Catamaran', sans-serif; color: var(--bark); text-decoration: none; }
+.top nav { display: flex; gap: clamp(.9rem, 3vw, 2rem); }
+.top nav a { color: var(--bark); font-weight: 600; text-decoration: none; padding: .4rem 0; }
+.top nav a:hover, .top nav [aria-current] { text-decoration: underline; text-decoration-thickness: 2px; }
+
+.hero { background: linear-gradient(var(--sky), #e8f5f8); position: relative; overflow: hidden; padding: clamp(2.5rem, 7vw, 6rem) clamp(1rem, 5vw, 4.5rem) 15rem; }
+.words { max-width: 46rem; }
+.hero h1 { font-weight: 900; font-size: clamp(2.7rem, 7.4vw, 5.9rem); line-height: .95; letter-spacing: -.02em; margin: 0 0 1.4rem; }
+.hero p { font-size: clamp(1.1rem, 1.7vw, 1.3rem); max-width: 34rem; margin: 0 0 2rem; }
+.pin label { display: block; font-weight: 600; margin-bottom: .45rem; }
+.pin div { display: flex; max-width: 27rem; background: #fff; border: 2px solid var(--bark); border-radius: 999px; padding: 4px; }
+.pin input { flex: 1; min-width: 0; border: 0; background: none; font: inherit; padding: .55rem 0 .55rem 1.2rem; outline: none; color: inherit; }
+.pin div:focus-within { box-shadow: 0 0 0 4px #4a231433; }
+.pin button, .ask { border: 0; border-radius: 999px; background: var(--bark); color: #fff; font: 600 1rem/1 'Hind Madurai', sans-serif; padding: .85rem 1.5rem; cursor: pointer; }
+.pin button:hover, .ask:hover { background: var(--clay); }
+.wire { position: absolute; left: 0; right: 0; bottom: 0; height: 13.75rem; }
+.wire > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+i > svg { display: block; width: var(--s); height: calc(var(--s) * .875); fill: var(--b); }
+.body { fill: var(--b); } .wing { fill: var(--w); }
+
+.plans, .helps { padding: clamp(3rem, 7vw, 5.5rem) clamp(1rem, 5vw, 4.5rem) 0; }
+.plans h2, .helps h2 { font-weight: 900; font-size: clamp(1.8rem, 3.6vw, 2.7rem); line-height: 1.08; margin: 0 0 1.6rem; }
+.plans ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); }
+.plans li { display: grid; grid-template-rows: 5.2rem; align-content: start; padding: 0 1rem 1.2rem 0; }
+.plans li i { align-self: end; }
+.plans li h3 { border-top: 3px solid var(--bark); margin: 0 -1rem 0 0; padding: .8rem 0 0; font-weight: 800; font-size: 1.35rem; line-height: 1.2; }
+.plans li p { margin: 0; }
+.speed { font-weight: 600; color: var(--soft); }
+.price { font: 800 1.7rem/1.5 'Catamaran', sans-serif; color: var(--clay); }
+.price span { font: 400 .95rem 'Hind Madurai', sans-serif; color: var(--soft); }
+.small { color: var(--soft); font-size: .98rem; margin: 1.4rem 0 0; }
+.helps { padding-bottom: 5rem; }
+.helps > div { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem clamp(1.2rem, 3vw, 2.6rem); }
+.helps h3 { font-weight: 800; font-size: 1.15rem; margin: 0 0 .5rem; }
+.helps ul { list-style: none; margin: 0; padding: 0; }
+.helps li a { display: block; padding: .5rem 0; text-decoration: none; color: inherit; border-top: 1px solid var(--line); }
+.helps li b { font-weight: 600; color: var(--clay); display: block; }
+.helps li a:hover b { text-decoration: underline; }
+.helps li span { font-size: .95rem; line-height: 1.4; color: var(--soft); display: block; }
+
+.help main { display: grid; grid-template-columns: minmax(0, 43rem) 15rem; gap: clamp(2rem, 6vw, 5rem); padding: clamp(1.6rem, 4vw, 3rem) clamp(1rem, 5vw, 4.5rem) 5rem; }
+.crumb { margin: 0; color: var(--soft); font-size: .95rem; }
+article h1 { font-weight: 900; font-size: clamp(2.1rem, 5vw, 3.2rem); line-height: 1.02; margin: .3rem 0 1rem; letter-spacing: -.01em; }
+article h2 { font-weight: 800; font-size: 1.4rem; line-height: 1.25; margin: 2rem 0 .5rem; }
+article p { margin: 0 0 .9rem; }
+article li { margin-bottom: .45rem; }
+.lead { font-size: 1.2rem; color: var(--soft); }
+article table { width: 100%; border-collapse: collapse; margin: .6rem 0 1.2rem; font-size: 1rem; }
+article th { text-align: left; background: var(--mist); color: var(--bark); font-weight: 600; }
+article th, article td { padding: .6rem .7rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+aside h2 { font-weight: 800; font-size: 1.1rem; margin: 2.2rem 0 .6rem; }
+aside ul { list-style: none; margin: 0 0 1.4rem; padding: 0; }
+aside li { padding: .3rem 0; }
+footer { background: var(--bark); color: #f3e7e0; padding: 1.8rem clamp(1rem, 5vw, 4.5rem); }
+footer p { margin: 0; max-width: 46rem; font-size: .98rem; }
+
+@media (max-width: 60rem) {
+  .plans ul { grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); row-gap: 1.4rem; }
+  .helps > div { grid-template-columns: repeat(2, 1fr); }
+  .help main { grid-template-columns: minmax(0, 1fr); gap: 0; }
+}
+@media (max-width: 34rem) {
+  .helps > div { grid-template-columns: minmax(0, 1fr); }
+  article table { font-size: .92rem; } article th, article td { padding: .5rem .4rem; }
+  .hero { padding-bottom: 13rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

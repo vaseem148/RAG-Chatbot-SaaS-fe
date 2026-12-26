@@ -1,0 +1,8 @@
+# pnpm settings for this project (there is no `packages:` key, so this is not a monorepo).
+# pnpm runs install scripts of dependencies only when they are named here.
+allowBuilds:
+  '@parcel/watcher': true
+  '@swc/core': true
+  esbuild: true
+  sharp: true
+  unrs-resolver: true
